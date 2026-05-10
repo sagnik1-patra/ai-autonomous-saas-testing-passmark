@@ -1,0 +1,29 @@
+{
+  "name": "ai-autonomous-saas-testing-passmark",
+  "version": "1.0.0",
+  "description": "AI-native E2E testing framework replacing selectors with natural language.",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit"
+  },
+  "keywords": [
+    "playwright",
+    "ai",
+    "testing",
+    "openrouter"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.12.12",
+    "dotenv": "^16.4.5",
+    "openai": "^4.47.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
